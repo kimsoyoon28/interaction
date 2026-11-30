@@ -1,0 +1,1123 @@
+body {
+    overflow-x: hidden;
+}
+
+body {
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+h1 {
+    font-family: "Bebas Neue", sans-serif;
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* ================================================
+   PC (기본, 1280px 이상)
+   ================================================ */
+
+/* ---------- 헤더 ---------- */
+.menubox {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 108px;
+    border-bottom: 1px solid #565656;
+    font-weight: 700;
+    font-size: 25px;
+    background-color: #f5ea8f;
+}
+
+.logo {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    font-size: 15px;
+    color: #474747;
+    font-weight: 500;
+}
+
+.menu .list {
+    white-space: nowrap;
+}
+
+.btn {
+    background-color: rgb(142, 202, 255);
+    color: aliceblue;
+    padding: 10px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* ---------- 히어로 ---------- */
+.hero {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1268 / 704;
+    background-color: #fdf8ea;
+    overflow: hidden;
+}
+
+.hero-dots {
+    position: absolute;
+    inset: 0;
+    background-image:
+        radial-gradient(circle at 8.91vw 3.86vw, #c9dbe6 1.73vw, transparent 1.77vw),
+        radial-gradient(circle at 2.05vw 10.73vw, #c9dbe6 1.73vw, transparent 1.77vw);
+    background-size: 13.72vw 13.72vw;
+}
+
+.hero-block {
+    position: absolute;
+    left: 28.8%;
+    top: 20.9%;
+    width: 42.4%;
+    height: 62.5%;
+    background-color: #ef8c8c;
+    transform-origin: bottom;
+    transition: transform 0.4s ease;
+    animation: block-rise 0.8s ease-out backwards;
+}
+
+.hero-block:hover {
+    transform: translateY(-1.2vw);
+}
+
+.hero-title {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50.7%;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: space-between;
+    padding: 0 6.4% 0 7.2%;
+    font-family: "Special Gothic Condensed One", Impact, sans-serif;
+    font-weight: 400;
+    font-size: 11vw;
+    line-height: 1;
+    letter-spacing: -0.01em;
+    color: #000;
+    pointer-events: none;
+}
+
+.hero-title-left {
+    animation: slide-from-left 0.8s 0.2s ease-out backwards;
+}
+
+.hero-title-right {
+    animation: slide-from-right 0.8s 0.2s ease-out backwards;
+}
+
+/* ---------- 애니메이션 ---------- */
+@keyframes block-rise {
+    from {
+        opacity: 0;
+        transform: scaleY(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scaleY(1);
+    }
+}
+
+@keyframes slide-from-left {
+    from {
+        opacity: 0;
+        transform: translateX(-4vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slide-from-right {
+    from {
+        opacity: 0;
+        transform: translateX(4vw);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes sway {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(4deg);
+    }
+
+    50% {
+        transform: rotate(-3deg);
+    }
+
+    75% {
+        transform: rotate(2deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+/* 움직임을 줄이고 싶은 사용자 설정 존중 */
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-block,
+    .hero-title-left,
+    .hero-title-right {
+        animation: none;
+        transition: none;
+    }
+}
+
+/* ---------- BEHIND THE LOOK ---------- */
+.look {
+    position: relative;
+    height: 994px;
+    background-color: #fffef0;
+    overflow: hidden;
+    font-family: "Special Gothic Condensed One", sans-serif;
+    color: #000;
+}
+
+.look-intro {
+    position: absolute;
+    top: 40px;
+    left: 113px;
+    width: 460px;
+}
+
+.look-title {
+    margin: 0 0 24px;
+    font-size: 50px;
+    line-height: 1;
+}
+
+.look-desc {
+    margin: 0;
+    font-size: 20px;
+    line-height: 38px;
+}
+
+.look-list {
+    position: absolute;
+    left: 113px;
+    bottom: 74px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 20px;
+    line-height: 33px;
+}
+
+.look-card {
+    position: absolute;
+    width: 13.2%;
+    height: 373px;
+    background-color: #d9d9d9;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+
+.look-card:hover {
+    transform: translateY(-20px);
+}
+
+.look-card-1 {
+    left: 36.1%;
+    top: 451px;
+}
+
+.look-card-2 {
+    left: 50.7%;
+    top: 306px;
+}
+
+.look-card-3 {
+    left: 65.2%;
+    top: 545px;
+}
+
+.look-card-4 {
+    left: 79.8%;
+    top: 84px;
+}
+
+.look-number {
+    position: absolute;
+    left: 8px;
+    bottom: 0;
+    font-size: 340px;
+    line-height: 0.7;
+    transition: color 0.4s ease;
+}
+
+.look-card:hover .look-number {
+    color: #ef8c8c;
+}
+
+.look-card-1 .look-number {
+    left: 17px;
+}
+
+.look-card-2 .look-number {
+    left: 56px;
+    bottom: 17px;
+}
+
+.look-card-3 .look-number {
+    left: 44px;
+    bottom: -20px;
+}
+
+/* ---------- SELECT BAG SERIES ---------- */
+.select {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1592 / 1162;
+    background-image: url("image/select-bg.png");
+    background-size: cover;
+    overflow: hidden;
+}
+
+.select-item {
+    position: absolute;
+    transform-origin: top center;
+}
+
+.select-item:hover {
+    animation: sway 1s ease-in-out;
+}
+
+.select-item-hoodie {
+    left: 7.2%;
+    top: 16.4%;
+    width: 18.8%;
+}
+
+.select-item-tee {
+    left: 27.3%;
+    top: 18.1%;
+    width: 15.4%;
+}
+
+.select-item-skirt {
+    left: 58.7%;
+    top: 17.9%;
+    width: 14.6%;
+}
+
+.select-item-shorts {
+    left: 77.8%;
+    top: 37%;
+    width: 15.1%;
+}
+
+.select-item-jeans {
+    left: 58.9%;
+    top: 50.3%;
+    width: 11.4%;
+}
+
+.select-item-cat {
+    left: 27%;
+    top: 59%;
+    width: 18.6%;
+}
+
+.select-title {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 92.5%;
+    margin: 0;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* ---------- SELECT YOUR INFLUENCER ARCHETYPE ---------- */
+.persona {
+    padding: 110px 7% 70px;
+    background-color: #fffef0;
+    color: #000;
+}
+
+.persona-title {
+    margin: 0 0 40px;
+    font-family: "Special Gothic Condensed One", sans-serif;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 1;
+}
+
+.persona-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.persona-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.persona-no {
+    margin: 0 0 12px 3px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.persona-photo {
+    aspect-ratio: 320 / 482;
+    overflow: hidden;
+}
+
+.persona-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.persona-photo-1 {
+    background-color: #f1bcd5;
+}
+
+.persona-photo-2 {
+    background-color: #c7dbe9;
+}
+
+.persona-photo-3 {
+    background-color: #fcf0be;
+}
+
+.persona-photo-4 {
+    background-color: #f9dadc;
+}
+
+.persona-info {
+    padding: 22px 18px 0;
+    margin-bottom: 36px;
+}
+
+.persona-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.persona-name {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.persona-count {
+    flex-shrink: 0;
+    padding: 4px 8px;
+    border: 1px solid #ccc;
+    background-color: #f4f4ee;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.persona-en {
+    margin: 6px 0 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: #5b6500;
+}
+
+.persona-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.persona-tags li {
+    padding: 4px 6px;
+    border: 1px solid #d6d6cc;
+    background-color: #f4f4ee;
+    font-size: 10px;
+    color: #555;
+}
+
+/* SELECT 버튼 (Silkscreen) */
+.persona-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: auto;
+    padding: 0;
+    height: 56px;
+    border: 0;
+    background-color: #d9e9fb;
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 0.08em;
+    color: #111;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.persona-btn:hover {
+    background-color: #ef8c8c;
+}
+
+.persona-btn:focus-visible {
+    outline: 3px solid #111;
+    outline-offset: 3px;
+}
+
+/* ---------- STYLE ARCHIVE ---------- */
+.archive {
+    padding: 40px 7% 60px;
+    background-color: #fff;
+    color: #000;
+}
+
+.archive-title {
+    margin: 0 0 24px;
+    font-family: "Otomanopee One", sans-serif;
+    font-weight: 400;
+    font-size: 8.6vw;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+    color: #a4cdf8;
+}
+
+.archive-gallery {
+    display: grid;
+    grid-template-columns: minmax(0, 5.2fr) minmax(0, 2.1fr) minmax(0, 2.7fr);
+    align-items: stretch;
+}
+
+.archive-photo {
+    overflow: hidden;
+    background-color: #eee;
+}
+
+.archive-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.archive-photo-right {
+    aspect-ratio: 265 / 616;
+}
+
+.archive-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0 4px;
+}
+
+.archive-muse {
+    margin: 0;
+    font-family: "Special Gothic Condensed One", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 1;
+}
+
+.archive-desc {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.archive-items {
+    margin-top: 44px;
+}
+
+.archive-items img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* SEE MORE 버튼 (Silkscreen) */
+.archive-more {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    height: 44px;
+    margin-top: 50px;
+    padding: 0;
+    border: 0;
+    background-color: #fffef0;
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 0.08em;
+    color: #111;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.archive-more:hover {
+    background-color: #ef8c8c;
+}
+
+.archive-more:focus-visible {
+    outline: 3px solid #111;
+    outline-offset: 3px;
+}
+
+/* ---------- GET THE LOOK ---------- */
+.getlook {
+    padding: 20px 7% 60px;
+    background-color: #d9e9fb;
+    color: #000;
+}
+
+.getlook-title {
+    margin: 0;
+    font-family: "Special Gothic Condensed One", sans-serif;
+    font-weight: 400;
+    font-size: 44px;
+    line-height: 1.1;
+    text-align: center;
+}
+
+.getlook-sub {
+    margin: 10px 0 0;
+    font-family: "Special Gothic Condensed One", sans-serif;
+    font-size: 22px;
+    line-height: 1;
+    text-align: center;
+}
+
+.getlook-board {
+    margin-top: 24px;
+    padding: 30px 0 20px;
+    background-color: #fff;
+}
+
+.getlook-row {
+    position: relative;
+    padding: 0 5.5%;
+}
+
+.getlook-row+.getlook-row {
+    margin-top: 30px;
+}
+
+.getlook-row img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.getlook-arrow {
+    position: absolute;
+    top: 44%;
+    transform: translateY(-50%);
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #111;
+    cursor: pointer;
+    line-height: 0;
+    transition: opacity 0.3s ease;
+}
+
+.getlook-arrow-prev {
+    left: -4px;
+}
+
+.getlook-arrow-next {
+    right: -4px;
+}
+
+.getlook-arrow:hover {
+    opacity: 0.5;
+}
+
+.getlook-arrow:focus-visible {
+    outline: 3px solid #111;
+    outline-offset: 3px;
+}
+
+.getlook .archive-more {
+    margin-top: 34px;
+}
+
+
+/* ================================================
+   PC 작은 화면 (1024px ~ 1279px)
+   ================================================ */
+@media (min-width: 1024px) and (max-width: 1279px) {
+    .menubox {
+        padding: 22px 28px;
+        font-size: 22px;
+    }
+
+    .menu {
+        gap: 18px;
+        font-size: 12px;
+    }
+
+    .btn {
+        padding: 8px 10px;
+    }
+}
+
+
+/* ================================================
+   태블릿 (768px ~ 1023px)
+   ================================================ */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    /* 헤더: 로고 위, 메뉴 아래 */
+    .menubox {
+        flex-direction: column;
+        gap: 12px;
+        padding: 16px 24px;
+        font-size: 20px;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px 18px;
+        font-size: 12px;
+    }
+
+    .btn {
+        padding: 8px 12px;
+    }
+
+    /* BEHIND THE LOOK */
+    .look {
+        height: 800px;
+    }
+
+    .look-intro {
+        left: 40px;
+        width: 330px;
+    }
+
+    .look-title {
+        font-size: 40px;
+    }
+
+    .look-desc {
+        font-size: 17px;
+        line-height: 30px;
+    }
+
+    .look-list {
+        left: 40px;
+        bottom: 50px;
+        font-size: 17px;
+        line-height: 28px;
+    }
+
+    .look-card {
+        height: 300px;
+    }
+
+    .look-card-1 {
+        top: 360px;
+    }
+
+    .look-card-2 {
+        top: 250px;
+    }
+
+    .look-card-3 {
+        top: 440px;
+    }
+
+    .look-card-4 {
+        top: 70px;
+    }
+
+    .look-number {
+        font-size: 260px;
+    }
+
+    /* 페르소나: 2열 */
+    .persona {
+        padding: 80px 6% 50px;
+    }
+
+    .persona-title {
+        font-size: 30px;
+    }
+
+    .persona-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px 20px;
+    }
+
+    .persona-btn {
+        height: 50px;
+        font-size: 18px;
+    }
+
+    .persona-btn svg {
+        width: 22px;
+    }
+
+    /* STYLE ARCHIVE */
+    .archive-muse {
+        font-size: 24px;
+    }
+
+    .archive-desc {
+        font-size: 11px;
+    }
+
+    .archive-more {
+        height: 50px;
+        font-size: 18px;
+    }
+
+    /* GET THE LOOK */
+    .getlook-title {
+        font-size: 36px;
+    }
+
+    .getlook-sub {
+        font-size: 18px;
+    }
+}
+
+
+/* ================================================
+   모바일 (767px 이하, 아이폰 17 = 402px 기준)
+   ================================================ */
+@media (max-width: 767px) {
+
+    /* 헤더: 로고 두 줄 + 메뉴 한 줄 */
+    .menubox {
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px 0;
+        padding: 14px 12px;
+    }
+
+    .menu {
+        display: contents;
+    }
+
+    .logo {
+        grid-column: 1 / 4;
+        order: 1;
+        width: 8.5em;
+        font-size: 16px;
+        line-height: 1.2;
+        white-space: normal;
+    }
+
+    .btn {
+        grid-column: 4;
+        order: 2;
+        justify-self: end;
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .menu .list {
+        display: block;
+        order: 3;
+        font-size: 2.3vw;
+    }
+
+    /* 히어로 */
+    .hero {
+        aspect-ratio: 402 / 620;
+    }
+
+    .hero-dots {
+        background-image:
+            radial-gradient(circle at 16.9vw 7.3vw, #c9dbe6 3.3vw, transparent 3.4vw),
+            radial-gradient(circle at 3.9vw 20.3vw, #c9dbe6 3.3vw, transparent 3.4vw);
+        background-size: 26vw 26vw;
+    }
+
+    .hero-block {
+        left: 20%;
+        top: 20%;
+        width: 60%;
+        height: 60%;
+    }
+
+    .hero-title {
+        flex-direction: column;
+        justify-content: center;
+        gap: 2vw;
+        padding: 0 6%;
+        font-size: 22vw;
+    }
+
+    .hero-title-right {
+        align-self: flex-end;
+    }
+
+    /* BEHIND THE LOOK */
+    .look {
+        height: auto;
+        padding: 40px 16px 48px;
+    }
+
+    .look-intro,
+    .look-list {
+        position: static;
+        width: auto;
+    }
+
+    .look-title {
+        font-size: 34px;
+        margin-bottom: 16px;
+    }
+
+    .look-desc {
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .look-cards {
+        display: flex;
+        gap: 6px;
+        margin: 24px 0 36px;
+    }
+
+    .look-card {
+        position: relative;
+        flex: 1;
+        width: auto;
+        height: 170px;
+    }
+
+    .look-card-1 {
+        left: auto;
+        top: auto;
+        margin-top: 60px;
+    }
+
+    .look-card-2 {
+        left: auto;
+        top: auto;
+        margin-top: 30px;
+    }
+
+    .look-card-3 {
+        left: auto;
+        top: auto;
+        margin-top: 90px;
+    }
+
+    .look-card-4 {
+        left: auto;
+        top: auto;
+        margin-top: 0;
+    }
+
+    .look-card .look-number {
+        left: 6px;
+        bottom: 0;
+        font-size: 130px;
+    }
+
+    .look-list {
+        font-size: 14px;
+        line-height: 26px;
+    }
+
+    /* SELECT BAG SERIES */
+    .select-title {
+        font-size: 16px;
+    }
+
+    /* 페르소나: 2열 */
+    .persona {
+        padding: 48px 16px 40px;
+    }
+
+    .persona-title {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+
+    .persona-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 10px;
+    }
+
+    .persona-no {
+        font-size: 11px;
+    }
+
+    .persona-info {
+        padding: 14px 2px 0;
+        margin-bottom: 16px;
+    }
+
+    .persona-name {
+        font-size: 14px;
+    }
+
+    .persona-count {
+        font-size: 9px;
+        padding: 3px 5px;
+    }
+
+    .persona-en {
+        font-size: 11px;
+    }
+
+    .persona-tags {
+        gap: 4px;
+        margin-top: 10px;
+    }
+
+    .persona-tags li {
+        font-size: 9px;
+        padding: 3px 4px;
+    }
+
+    .persona-btn {
+        height: 40px;
+        font-size: 16px;
+        gap: 6px;
+    }
+
+    .persona-btn svg {
+        width: 16px;
+    }
+
+    /* STYLE ARCHIVE */
+    .archive {
+        padding: 28px 16px 40px;
+    }
+
+    .archive-title {
+        margin-bottom: 16px;
+    }
+
+    .archive-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .archive-photo-left {
+        grid-column: 1 / -1;
+        aspect-ratio: 526 / 604;
+    }
+
+    .archive-text {
+        padding: 12px 10px 0 0;
+    }
+
+    .archive-muse {
+        font-size: 20px;
+    }
+
+    .archive-desc {
+        font-size: 10px;
+    }
+
+    .archive-items {
+        margin-top: 24px;
+    }
+
+    .archive-more {
+        height: 40px;
+        margin-top: 24px;
+        font-size: 16px;
+        gap: 8px;
+    }
+
+    .archive-more svg {
+        width: 18px;
+    }
+
+    /* GET THE LOOK */
+    .getlook {
+        padding: 24px 16px 40px;
+    }
+
+    .getlook-title {
+        font-size: 28px;
+    }
+
+    .getlook-sub {
+        font-size: 14px;
+        margin-top: 6px;
+    }
+
+    .getlook-board {
+        margin-top: 16px;
+        padding: 16px 0 8px;
+    }
+
+    .getlook-row {
+        padding: 0 9%;
+    }
+
+    .getlook-row+.getlook-row {
+        margin-top: 12px;
+    }
+
+    .getlook-arrow svg {
+        width: 12px;
+        height: auto;
+    }
+
+    .getlook .archive-more {
+        margin-top: 20px;
+    }
+}
+
+/* ================================================
+   헤더 맨 위 고정
+   ================================================ */
+html,
+body {
+    overflow-x: clip;
+}
+
+.menubox {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
