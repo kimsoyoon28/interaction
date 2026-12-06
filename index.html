@@ -12,26 +12,33 @@
         rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Otomanopee+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="index.css">
 </head>
 
+
 <body>
-    <div class="menubox">
+    <header class="menubox">
         <div class="logo">SEARCH YOUR MUSE</div>
         <div class="menu">
             <div class="list">[01] THE MUSES</div>
             <div class="list">[02] STYLE TEST</div>
-            <div class="list">[01] STYLE GUIDE</div>
-            <div class="list">[01] STYLE ARCHIVE</div>
+            <div class="list">[03] STYLE GUIDE</div>
+            <div class="list">[04] STYLE ARCHIVE</div>
             <div class="btn">테스트 시작!</div>
 
         </div>
-    </div>
+    </header>
     <main class="main">
         <section class="hero">
             <div class="hero-dots" aria-hidden="true"></div>
-            <div class="hero-block" aria-hidden="true"></div>
+            <div class="hero-clock">
+                <img class="clock-face" src="image/clock.png" alt="캐릭터와 소품이 시계 모양으로 배치된 이미지">
+                <div class="needle needle-minute"><img src="image/minute-hand.png" alt="분침"></div>
+                <div class="needle needle-hour"><img src="image/hour-hand.png" alt="시침"></div>
+                <div class="clock-center"></div>
+            </div>
             <h1 class="hero-title">
                 <span class="hero-title-left">SEARCH</span>
                 <span class="hero-title-right">MY STYLE</span>
@@ -46,10 +53,40 @@
             </div>
 
             <div class="look-cards">
-                <div class="look-card look-card-1"><span class="look-number">1</span></div>
-                <div class="look-card look-card-2"><span class="look-number">2</span></div>
-                <div class="look-card look-card-3"><span class="look-number">3</span></div>
-                <div class="look-card look-card-4"><span class="look-number">4</span></div>
+                <div class="look-card look-card-1" role="button" tabindex="0">
+                    <span class="look-number">1</span>
+                    <div class="look-info">
+                        <h3 class="look-info-title">CUTE<br>&amp; LOVELY</h3>
+                        <p class="look-info-desc">SOFT COLORS AND DELICATE DETAILS CREATE A SWEET, FEMININE LOOK.</p>
+                    </div>
+                </div>
+
+                <div class="look-card look-card-2" role="button" tabindex="0">
+                    <span class="look-number">2</span>
+                    <div class="look-info">
+                        <h3 class="look-info-title">HIP<br>&amp; STREET</h3>
+                        <p class="look-info-desc">BOLD SILHOUETTES AND CASUAL PIECES EXPRESS A CONFIDENT STREET MOOD.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="look-card look-card-3" role="button" tabindex="0">
+                    <span class="look-number">3</span>
+                    <div class="look-info">
+                        <h3 class="look-info-title">COLORFUL<br>&amp; UNIQUE</h3>
+                        <p class="look-info-desc">VIVID COLORS AND PLAYFUL COMBINATIONS HIGHLIGHT INDIVIDUAL
+                            PERSONALITY.</p>
+                    </div>
+                </div>
+
+                <div class="look-card look-card-4" role="button" tabindex="0">
+                    <span class="look-number">4</span>
+                    <div class="look-info">
+                        <h3 class="look-info-title">MODERN<br>&amp; CHIC</h3>
+                        <p class="look-info-desc">CLEAN LINES AND REFINED DETAILS CREATE A SIMPLE, SOPHISTICATED STYLE.
+                        </p>
+                    </div>
+                </div>
             </div>
 
             <ul class="look-list">
@@ -214,35 +251,46 @@
         <p class="getlook-sub">EVERY PIECE, PERFECTLY STYLED.</p>
 
         <div class="getlook-board">
-            <div class="getlook-row">
+            <div class="getlook-row" data-row="0">
                 <button class="getlook-arrow getlook-arrow-prev" type="button" aria-label="이전 상품">
-                    <svg width="26" height="64" viewBox="0 0 26 64" fill="none" aria-hidden="true">
-                        <path d="M25 1L1 32L25 63" stroke="currentColor" stroke-width="1.5" />
+                    <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
+                        <circle cx="24" cy="24" r="24" fill="#a4cdf8" />
+                        <path d="M19 14L35 24L19 34Z" fill="#fff" />
                     </svg>
                 </button>
-                <img src="image/getlook-row-1.png" alt="캐릭터에게 어울리는 모자, 안경, 시계, 신발 상품">
+
+                <div class="getlook-window">
+                    <div class="getlook-track"></div>
+                </div>
+
                 <button class="getlook-arrow getlook-arrow-next" type="button" aria-label="다음 상품">
-                    <svg width="26" height="64" viewBox="0 0 26 64" fill="none" aria-hidden="true">
-                        <path d="M1 1L25 32L1 63" stroke="currentColor" stroke-width="1.5" />
+                    <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
+                        <circle cx="24" cy="24" r="24" fill="#a4cdf8" />
+                        <path d="M19 14L35 24L19 34Z" fill="#fff" />
                     </svg>
                 </button>
             </div>
 
-            <div class="getlook-row">
+            <div class="getlook-row" data-row="1">
                 <button class="getlook-arrow getlook-arrow-prev" type="button" aria-label="이전 상품">
-                    <svg width="26" height="64" viewBox="0 0 26 64" fill="none" aria-hidden="true">
-                        <path d="M25 1L1 32L25 63" stroke="currentColor" stroke-width="1.5" />
+                    <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
+                        <circle cx="24" cy="24" r="24" fill="#a4cdf8" />
+                        <path d="M19 14L35 24L19 34Z" fill="#fff" />
                     </svg>
                 </button>
-                <img src="image/getlook-row-2.png" alt="캐릭터에게 어울리는 가방 상품">
+
+                <div class="getlook-window">
+                    <div class="getlook-track"></div>
+                </div>
+
                 <button class="getlook-arrow getlook-arrow-next" type="button" aria-label="다음 상품">
-                    <svg width="26" height="64" viewBox="0 0 26 64" fill="none" aria-hidden="true">
-                        <path d="M1 1L25 32L1 63" stroke="currentColor" stroke-width="1.5" />
+                    <svg width="48" height="48" viewBox="0 0 48 48" aria-hidden="true">
+                        <circle cx="24" cy="24" r="24" fill="#a4cdf8" />
+                        <path d="M19 14L35 24L19 34Z" fill="#fff" />
                     </svg>
                 </button>
             </div>
         </div>
-
         <button class="archive-more" type="button">
             SEE MORE
             <svg width="24" height="14" viewBox="0 0 28 16" fill="none" aria-hidden="true">
@@ -250,6 +298,111 @@
             </svg>
         </button>
     </section>
+    <script>
+        const cards = document.querySelectorAll('.look-card');
+        cards.forEach((card) => {
+            card.addEventListener('click', () => {
+                card.classList.toggle('is-active');
+            });
+        });
+
+        const minuteNeedle = document.querySelector('.needle-minute');
+        const hourNeedle = document.querySelector('.needle-hour');
+
+        const speed = 600;  /* 1 = 진짜 시계 속도, 600 = 구경하기 좋은 빠른 속도 */
+
+        const now = new Date();
+        const startSec = now.getHours() * 3600 + now.getMinutes() * 60 + now.getSeconds();
+        const startTime = Date.now();
+
+        function moveClock() {
+            const passed = (Date.now() - startTime) / 1000 * speed;
+            const total = startSec + passed;
+
+            const minuteDeg = total / 3600 * 360;
+            const hourDeg = total / 43200 * 360;
+
+            minuteNeedle.style.transform = `rotate(${minuteDeg - 49}deg)`;
+            hourNeedle.style.transform = `rotate(${hourDeg - 307}deg)`;
+        }
+
+        moveClock();
+        setInterval(moveClock, 100);
+
+        /* ===== GET THE LOOK ===== */
+        /* 사진은 예전처럼 5개 붙은 이미지, 글씨는 그 아래에 5칸으로 들어가요 */
+        const info = (name, en, price) => ({name: name, en: en, price: price});
+
+        const topInfo = [
+            info('스퀘어 토 더비 슈즈', 'Square Derby Shoes', '₩1,290,000'),
+            info('스퀘어 토 더비 슈즈', 'Square Derby Shoes', '₩1,290,000'),
+            info('스퀘어 토 더비 슈즈', 'Square Derby Shoes', '₩1,290,000'),
+            info('스퀘어 토 더비 슈즈', 'Square Derby Shoes', '₩1,290,000'),
+            info('스퀘어 토 더비 슈즈', 'Square Derby Shoes', '₩1,290,000')
+        ];
+
+        const bagInfo = [
+            info('스퀘어 토 더비 슈즈', 'Square Derby Shoes', '₩1,290,000'),
+            info('스퀘어 토 더비 슈즈', 'Square Derby Shoes', '₩1,290,000'),
+            info('스퀘어 토 더비 슈즈', 'Square Derby Shoes', '₩1,290,000'),
+            info('스퀘어 토 더비 슈즈', 'Square Derby Shoes', '₩1,290,000'),
+            info('스퀘어 토 더비 슈즈', 'Square Derby Shoes', '₩1,290,000')
+        ];
+
+        const products = [
+            [   /* 위 줄: 1페이지, 2페이지 */
+                {img: 'image/getlook-row-1.png', items: topInfo},
+                {img: 'image/getlook-row-1.png', items: topInfo}
+            ],
+            [   /* 아래 줄: 1페이지, 2페이지 */
+                {img: 'image/getlook-row-2.png', items: bagInfo},
+                {img: 'image/getlook-row-2.png', items: bagInfo}
+            ]
+        ];
+
+        document.querySelectorAll('.getlook-row').forEach((row) => {
+            const track = row.querySelector('.getlook-track');
+            const pages = products[row.dataset.row];
+            const prev = row.querySelector('.getlook-arrow-prev');
+            const next = row.querySelector('.getlook-arrow-next');
+            let page = 0;
+
+            pages.forEach((p) => {
+                const pageBox = document.createElement('div');
+                pageBox.className = 'getlook-page';
+
+                let html = '<img class="getlook-img" src="' + p.img + '" alt="캐릭터에게 어울리는 상품">';
+                html += '<div class="getlook-info">';
+                p.items.forEach((it) => {
+                    html +=
+                        '<div class="getlook-item">' +
+                        '<p class="getlook-name">' + it.name + '</p>' +
+                        '<p class="getlook-en">' + it.en + '</p>' +
+                        '<p class="getlook-price">' + it.price + '</p>' +
+                        '</div>';
+                });
+                html += '</div>';
+
+                pageBox.innerHTML = html;
+                track.appendChild(pageBox);
+            });
+
+            function showPage() {
+                track.style.transform = `translateX(-${page * 100}%)`;
+            }
+
+            next.addEventListener('click', () => {
+                page = (page + 1) % pages.length;
+                showPage();
+            });
+
+            prev.addEventListener('click', () => {
+                page = (page - 1 + pages.length) % pages.length;
+                showPage();
+            });
+        });
+
+    </script>
 </body>
 
 </html>
